@@ -9,6 +9,10 @@ describe("practices data", () => {
     expect(categories.length).toBeGreaterThan(0);
   });
 
+  // Guards against incomplete data entries in practices.ts — ensures every
+  // Category object has all fields (slug, title, icon, description, color,
+  // and a non-empty principles array) that the UI components depend on at
+  // runtime, so a missing field won't silently cause a broken page.
   it("every category has required fields", () => {
     for (const cat of categories) {
       expect(cat.slug).toBeTruthy();
