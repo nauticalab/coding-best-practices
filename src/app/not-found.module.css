@@ -1,0 +1,35 @@
+.page {
+  min-height: calc(100vh - var(--nav-height));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.content {
+  text-align: center;
+}
+
+.code {
+  display: block;
+  font-size: 6rem;
+  font-weight: 800;
+  color: var(--border);
+  line-height: 1;
+  margin-bottom: 1rem;
+}
+
+.title {
+  font-size: 1.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.description {
+  color: var(--secondary);
+  margin-bottom: 2rem;
+}
+
+.link {
+  font-weight: 600;
+  color: var(--primary);
+}
